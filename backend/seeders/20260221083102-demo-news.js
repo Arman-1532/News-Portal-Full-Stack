@@ -44,7 +44,7 @@ module.exports = {
         createdAt: new Date(),
         updatedAt: new Date()
       }
-    ]);
+    ], { ignoreDuplicates: true }); // prevent inserting duplicates if seeder is run multiple times
   },
 
   async down(queryInterface, Sequelize) {
